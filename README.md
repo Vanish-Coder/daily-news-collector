@@ -1,1 +1,2 @@
-# daily-news-collector
+# daily-news-collector 
+# This is going to be a website where you can view news headlines (and then open up the article throgh a link), along with near-live chatting for each headline to share opinions on the matter (for now chatting is planned to be done through Disqus). However, production for this is going to be slowed down severely because of another project I've started, so no releases will be out for a decently long time.
