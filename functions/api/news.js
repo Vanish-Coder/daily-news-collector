@@ -34,7 +34,12 @@ export async function onRequestGet({ request, env }) {
   }
 
   try {
-    const response = await fetch(apiUrl);
+    const response = await fetch(apiUrl, {
+  headers: {
+    "User-Agent": "Daily News Collector/1.0",
+    "Accept": "application/json"
+  }
+});
     const data = await response.json();
 
     return Response.json(data, {
